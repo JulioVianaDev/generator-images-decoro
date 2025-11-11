@@ -1,0 +1,63 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "classic"
+    ],
+    "colorPalette": [
+      "green",
+      "navy"
+    ],
+    "textures": [
+      "wood",
+      "leather"
+    ],
+    "stylesDetails": [
+      {
+        "value": "classic",
+        "label": "Clássico"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "green",
+        "label": "Verde"
+      },
+      {
+        "value": "navy",
+        "label": "Azul Marinho"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "leather",
+        "label": "Couro"
+      }
+    ],
+    "comfortElements": [
+      "plants",
+      "library",
+      "fireplace"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      },
+      {
+        "id": "library",
+        "label": "Biblioteca",
+        "emoji": "📚"
+      },
+      {
+        "id": "fireplace",
+        "label": "Lareiras",
+        "emoji": "🔥"
+      }
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "rustic"
+    ],
+    "colorPalette": [
+      "gray",
+      "blue",
+      "brown"
+    ],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "rustic",
+        "label": "Rústico"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "gray",
+        "label": "Cinza"
+      },
+      {
+        "value": "blue",
+        "label": "Azul"
+      },
+      {
+        "value": "brown",
+        "label": "Marrom"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "paintings",
+      "plants",
+      "fireplace"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      },
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      },
+      {
+        "id": "fireplace",
+        "label": "Lareiras",
+        "emoji": "🔥"
+      }
+    ]
+  }
+}

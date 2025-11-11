@@ -1,0 +1,46 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "rustic"
+    ],
+    "colorPalette": [
+      "black"
+    ],
+    "textures": [
+      "wood",
+      "stone"
+    ],
+    "stylesDetails": [
+      {
+        "value": "rustic",
+        "label": "Rústico"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "black",
+        "label": "Preto"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "stone",
+        "label": "Pedra"
+      }
+    ],
+    "comfortElements": [
+      "hometheater"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "hometheater",
+        "label": "Home Theater",
+        "emoji": "🎬"
+      }
+    ]
+  }
+}

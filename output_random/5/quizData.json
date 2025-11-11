@@ -1,0 +1,39 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "contemporary"
+    ],
+    "colorPalette": [],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "contemporary",
+        "label": "Contemporâneo"
+      }
+    ],
+    "colorsDetails": [],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "plants"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "maximalist"
+    ],
+    "colorPalette": [
+      "white",
+      "beige"
+    ],
+    "textures": [
+      "stone",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "maximalist",
+        "label": "Maximalista"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "white",
+        "label": "Branco"
+      },
+      {
+        "value": "beige",
+        "label": "Bege"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "stone",
+        "label": "Pedra"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [],
+    "comfortElementsDetails": []
+  }
+}

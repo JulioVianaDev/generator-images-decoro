@@ -1,0 +1,39 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "classic"
+    ],
+    "colorPalette": [],
+    "textures": [
+      "stone",
+      "leather"
+    ],
+    "stylesDetails": [
+      {
+        "value": "classic",
+        "label": "Clássico"
+      }
+    ],
+    "colorsDetails": [],
+    "texturesDetails": [
+      {
+        "value": "stone",
+        "label": "Pedra"
+      },
+      {
+        "value": "leather",
+        "label": "Couro"
+      }
+    ],
+    "comfortElements": [
+      "fireplace"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "fireplace",
+        "label": "Lareiras",
+        "emoji": "🔥"
+      }
+    ]
+  }
+}

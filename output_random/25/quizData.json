@@ -1,0 +1,43 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "scandinavian"
+    ],
+    "colorPalette": [
+      "blue",
+      "green"
+    ],
+    "textures": [
+      "stone",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "scandinavian",
+        "label": "Escandinavo"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "blue",
+        "label": "Azul"
+      },
+      {
+        "value": "green",
+        "label": "Verde"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "stone",
+        "label": "Pedra"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [],
+    "comfortElementsDetails": []
+  }
+}

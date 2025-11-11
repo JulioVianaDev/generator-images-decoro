@@ -1,0 +1,57 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "minimalist"
+    ],
+    "colorPalette": [],
+    "textures": [
+      "metal",
+      "wood"
+    ],
+    "stylesDetails": [
+      {
+        "value": "minimalist",
+        "label": "Minimalista"
+      }
+    ],
+    "colorsDetails": [],
+    "texturesDetails": [
+      {
+        "value": "metal",
+        "label": "Metal"
+      },
+      {
+        "value": "wood",
+        "label": "Madeira"
+      }
+    ],
+    "comfortElements": [
+      "paintings",
+      "plants",
+      "sculptures",
+      "mirrors"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      },
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      },
+      {
+        "id": "sculptures",
+        "label": "Escultura",
+        "emoji": "🗿"
+      },
+      {
+        "id": "mirrors",
+        "label": "Espelhos",
+        "emoji": "🪞"
+      }
+    ]
+  }
+}

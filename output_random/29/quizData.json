@@ -1,0 +1,57 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "scandinavian"
+    ],
+    "colorPalette": [
+      "white",
+      "red"
+    ],
+    "textures": [
+      "leather",
+      "wood"
+    ],
+    "stylesDetails": [
+      {
+        "value": "scandinavian",
+        "label": "Escandinavo"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "white",
+        "label": "Branco"
+      },
+      {
+        "value": "red",
+        "label": "Vermelho"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "leather",
+        "label": "Couro"
+      },
+      {
+        "value": "wood",
+        "label": "Madeira"
+      }
+    ],
+    "comfortElements": [
+      "bar",
+      "paintings"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "bar",
+        "label": "Bar de bebidas",
+        "emoji": "🍷"
+      },
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      }
+    ]
+  }
+}

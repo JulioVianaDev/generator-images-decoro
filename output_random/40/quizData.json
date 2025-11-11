@@ -1,0 +1,68 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "maximalist"
+    ],
+    "colorPalette": [
+      "brown",
+      "black",
+      "red"
+    ],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "maximalist",
+        "label": "Maximalista"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "brown",
+        "label": "Marrom"
+      },
+      {
+        "value": "black",
+        "label": "Preto"
+      },
+      {
+        "value": "red",
+        "label": "Vermelho"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "plants",
+      "paintings",
+      "library"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      },
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      },
+      {
+        "id": "library",
+        "label": "Biblioteca",
+        "emoji": "📚"
+      }
+    ]
+  }
+}

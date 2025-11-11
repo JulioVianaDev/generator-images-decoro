@@ -1,0 +1,57 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "modern"
+    ],
+    "colorPalette": [],
+    "textures": [
+      "stone",
+      "leather"
+    ],
+    "stylesDetails": [
+      {
+        "value": "modern",
+        "label": "Moderno"
+      }
+    ],
+    "colorsDetails": [],
+    "texturesDetails": [
+      {
+        "value": "stone",
+        "label": "Pedra"
+      },
+      {
+        "value": "leather",
+        "label": "Couro"
+      }
+    ],
+    "comfortElements": [
+      "mesa-de-bilhar-e-jantar",
+      "adega",
+      "bar",
+      "plants"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "mesa-de-bilhar-e-jantar",
+        "label": "Mesa de Bilhar",
+        "emoji": "🎱"
+      },
+      {
+        "id": "adega",
+        "label": "Adega",
+        "emoji": "🍷"
+      },
+      {
+        "id": "bar",
+        "label": "Bar de bebidas",
+        "emoji": "🍷"
+      },
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      }
+    ]
+  }
+}

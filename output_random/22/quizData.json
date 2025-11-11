@@ -1,0 +1,39 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "scandinavian"
+    ],
+    "colorPalette": [],
+    "textures": [
+      "metal",
+      "wood"
+    ],
+    "stylesDetails": [
+      {
+        "value": "scandinavian",
+        "label": "Escandinavo"
+      }
+    ],
+    "colorsDetails": [],
+    "texturesDetails": [
+      {
+        "value": "metal",
+        "label": "Metal"
+      },
+      {
+        "value": "wood",
+        "label": "Madeira"
+      }
+    ],
+    "comfortElements": [
+      "library"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "library",
+        "label": "Biblioteca",
+        "emoji": "📚"
+      }
+    ]
+  }
+}

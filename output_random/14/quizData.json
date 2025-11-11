@@ -1,0 +1,56 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "industrial"
+    ],
+    "colorPalette": [
+      "white",
+      "black",
+      "navy"
+    ],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "industrial",
+        "label": "Industrial"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "white",
+        "label": "Branco"
+      },
+      {
+        "value": "black",
+        "label": "Preto"
+      },
+      {
+        "value": "navy",
+        "label": "Azul Marinho"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "bar"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "bar",
+        "label": "Bar de bebidas",
+        "emoji": "🍷"
+      }
+    ]
+  }
+}

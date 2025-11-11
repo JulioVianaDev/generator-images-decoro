@@ -1,0 +1,58 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "tropical"
+    ],
+    "colorPalette": [
+      "white"
+    ],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "tropical",
+        "label": "Tropical"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "white",
+        "label": "Branco"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "hometheater",
+      "library",
+      "frigobar"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "hometheater",
+        "label": "Home Theater",
+        "emoji": "🎬"
+      },
+      {
+        "id": "library",
+        "label": "Biblioteca",
+        "emoji": "📚"
+      },
+      {
+        "id": "frigobar",
+        "label": "Frigobar",
+        "emoji": "🍸"
+      }
+    ]
+  }
+}

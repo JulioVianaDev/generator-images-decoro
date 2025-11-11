@@ -1,0 +1,39 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "minimalist"
+    ],
+    "colorPalette": [],
+    "textures": [
+      "leather",
+      "wood"
+    ],
+    "stylesDetails": [
+      {
+        "value": "minimalist",
+        "label": "Minimalista"
+      }
+    ],
+    "colorsDetails": [],
+    "texturesDetails": [
+      {
+        "value": "leather",
+        "label": "Couro"
+      },
+      {
+        "value": "wood",
+        "label": "Madeira"
+      }
+    ],
+    "comfortElements": [
+      "mesa-de-bilhar-e-jantar"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "mesa-de-bilhar-e-jantar",
+        "label": "Mesa de Bilhar",
+        "emoji": "🎱"
+      }
+    ]
+  }
+}

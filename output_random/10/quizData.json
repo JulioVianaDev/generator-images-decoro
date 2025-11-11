@@ -1,0 +1,57 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "tropical"
+    ],
+    "colorPalette": [],
+    "textures": [
+      "metal",
+      "wood"
+    ],
+    "stylesDetails": [
+      {
+        "value": "tropical",
+        "label": "Tropical"
+      }
+    ],
+    "colorsDetails": [],
+    "texturesDetails": [
+      {
+        "value": "metal",
+        "label": "Metal"
+      },
+      {
+        "value": "wood",
+        "label": "Madeira"
+      }
+    ],
+    "comfortElements": [
+      "library",
+      "paintings",
+      "sculptures",
+      "fireplace"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "library",
+        "label": "Biblioteca",
+        "emoji": "📚"
+      },
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      },
+      {
+        "id": "sculptures",
+        "label": "Escultura",
+        "emoji": "🗿"
+      },
+      {
+        "id": "fireplace",
+        "label": "Lareiras",
+        "emoji": "🔥"
+      }
+    ]
+  }
+}

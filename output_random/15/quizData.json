@@ -1,0 +1,69 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "minimalist"
+    ],
+    "colorPalette": [
+      "red",
+      "navy"
+    ],
+    "textures": [
+      "stone",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "minimalist",
+        "label": "Minimalista"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "red",
+        "label": "Vermelho"
+      },
+      {
+        "value": "navy",
+        "label": "Azul Marinho"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "stone",
+        "label": "Pedra"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "paintings",
+      "mesa-de-bilhar-e-jantar",
+      "mirrors",
+      "plants"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      },
+      {
+        "id": "mesa-de-bilhar-e-jantar",
+        "label": "Mesa de Bilhar",
+        "emoji": "🎱"
+      },
+      {
+        "id": "mirrors",
+        "label": "Espelhos",
+        "emoji": "🪞"
+      },
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      }
+    ]
+  }
+}

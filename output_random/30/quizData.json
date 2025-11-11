@@ -1,0 +1,63 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "maximalist"
+    ],
+    "colorPalette": [
+      "beige",
+      "black"
+    ],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "maximalist",
+        "label": "Maximalista"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "beige",
+        "label": "Bege"
+      },
+      {
+        "value": "black",
+        "label": "Preto"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "paintings",
+      "fireplace",
+      "hometheater"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      },
+      {
+        "id": "fireplace",
+        "label": "Lareiras",
+        "emoji": "🔥"
+      },
+      {
+        "id": "hometheater",
+        "label": "Home Theater",
+        "emoji": "🎬"
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "vintage"
+    ],
+    "colorPalette": [],
+    "textures": [
+      "wood",
+      "leather"
+    ],
+    "stylesDetails": [
+      {
+        "value": "vintage",
+        "label": "Retrô/Vintage"
+      }
+    ],
+    "colorsDetails": [],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "leather",
+        "label": "Couro"
+      }
+    ],
+    "comfortElements": [
+      "paintings",
+      "mirrors",
+      "bar",
+      "plants"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      },
+      {
+        "id": "mirrors",
+        "label": "Espelhos",
+        "emoji": "🪞"
+      },
+      {
+        "id": "bar",
+        "label": "Bar de bebidas",
+        "emoji": "🍷"
+      },
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      }
+    ]
+  }
+}

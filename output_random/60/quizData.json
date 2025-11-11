@@ -1,0 +1,46 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "classic"
+    ],
+    "colorPalette": [
+      "gray"
+    ],
+    "textures": [
+      "stone",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "classic",
+        "label": "Clássico"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "gray",
+        "label": "Cinza"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "stone",
+        "label": "Pedra"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "paintings"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      }
+    ]
+  }
+}

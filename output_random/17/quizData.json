@@ -1,0 +1,57 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "minimalist"
+    ],
+    "colorPalette": [
+      "purple",
+      "black"
+    ],
+    "textures": [
+      "stone",
+      "leather"
+    ],
+    "stylesDetails": [
+      {
+        "value": "minimalist",
+        "label": "Minimalista"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "purple",
+        "label": "Roxo"
+      },
+      {
+        "value": "black",
+        "label": "Preto"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "stone",
+        "label": "Pedra"
+      },
+      {
+        "value": "leather",
+        "label": "Couro"
+      }
+    ],
+    "comfortElements": [
+      "plants",
+      "bar"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      },
+      {
+        "id": "bar",
+        "label": "Bar de bebidas",
+        "emoji": "🍷"
+      }
+    ]
+  }
+}

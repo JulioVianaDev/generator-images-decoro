@@ -1,0 +1,58 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "rustic"
+    ],
+    "colorPalette": [
+      "blue"
+    ],
+    "textures": [
+      "metal",
+      "wood"
+    ],
+    "stylesDetails": [
+      {
+        "value": "rustic",
+        "label": "Rústico"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "blue",
+        "label": "Azul"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "metal",
+        "label": "Metal"
+      },
+      {
+        "value": "wood",
+        "label": "Madeira"
+      }
+    ],
+    "comfortElements": [
+      "plants",
+      "mesa-de-bilhar-e-jantar",
+      "paintings"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      },
+      {
+        "id": "mesa-de-bilhar-e-jantar",
+        "label": "Mesa de Bilhar",
+        "emoji": "🎱"
+      },
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      }
+    ]
+  }
+}

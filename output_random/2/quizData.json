@@ -1,0 +1,43 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "scandinavian"
+    ],
+    "colorPalette": [
+      "black",
+      "navy"
+    ],
+    "textures": [
+      "stone",
+      "leather"
+    ],
+    "stylesDetails": [
+      {
+        "value": "scandinavian",
+        "label": "Escandinavo"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "black",
+        "label": "Preto"
+      },
+      {
+        "value": "navy",
+        "label": "Azul Marinho"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "stone",
+        "label": "Pedra"
+      },
+      {
+        "value": "leather",
+        "label": "Couro"
+      }
+    ],
+    "comfortElements": [],
+    "comfortElementsDetails": []
+  }
+}

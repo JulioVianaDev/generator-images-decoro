@@ -1,0 +1,64 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "contemporary"
+    ],
+    "colorPalette": [
+      "red"
+    ],
+    "textures": [
+      "metal",
+      "wood"
+    ],
+    "stylesDetails": [
+      {
+        "value": "contemporary",
+        "label": "Contemporâneo"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "red",
+        "label": "Vermelho"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "metal",
+        "label": "Metal"
+      },
+      {
+        "value": "wood",
+        "label": "Madeira"
+      }
+    ],
+    "comfortElements": [
+      "library",
+      "fireplace",
+      "frigobar",
+      "sculptures"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "library",
+        "label": "Biblioteca",
+        "emoji": "📚"
+      },
+      {
+        "id": "fireplace",
+        "label": "Lareiras",
+        "emoji": "🔥"
+      },
+      {
+        "id": "frigobar",
+        "label": "Frigobar",
+        "emoji": "🍸"
+      },
+      {
+        "id": "sculptures",
+        "label": "Escultura",
+        "emoji": "🗿"
+      }
+    ]
+  }
+}

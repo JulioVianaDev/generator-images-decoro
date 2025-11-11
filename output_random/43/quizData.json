@@ -1,0 +1,38 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "maximalist"
+    ],
+    "colorPalette": [
+      "white"
+    ],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "maximalist",
+        "label": "Maximalista"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "white",
+        "label": "Branco"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [],
+    "comfortElementsDetails": []
+  }
+}

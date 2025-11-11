@@ -1,0 +1,52 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "minimalist"
+    ],
+    "colorPalette": [
+      "beige"
+    ],
+    "textures": [
+      "leather",
+      "stone"
+    ],
+    "stylesDetails": [
+      {
+        "value": "minimalist",
+        "label": "Minimalista"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "beige",
+        "label": "Bege"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "leather",
+        "label": "Couro"
+      },
+      {
+        "value": "stone",
+        "label": "Pedra"
+      }
+    ],
+    "comfortElements": [
+      "mesa-de-bilhar-e-jantar",
+      "paintings"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "mesa-de-bilhar-e-jantar",
+        "label": "Mesa de Bilhar",
+        "emoji": "🎱"
+      },
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      }
+    ]
+  }
+}

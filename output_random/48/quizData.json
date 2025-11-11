@@ -1,0 +1,31 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "classic"
+    ],
+    "colorPalette": [],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "classic",
+        "label": "Clássico"
+      }
+    ],
+    "colorsDetails": [],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [],
+    "comfortElementsDetails": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "modern"
+    ],
+    "colorPalette": [
+      "yellow"
+    ],
+    "textures": [
+      "metal",
+      "wood"
+    ],
+    "stylesDetails": [
+      {
+        "value": "modern",
+        "label": "Moderno"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "yellow",
+        "label": "Amarelo"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "metal",
+        "label": "Metal"
+      },
+      {
+        "value": "wood",
+        "label": "Madeira"
+      }
+    ],
+    "comfortElements": [
+      "adega",
+      "paintings",
+      "mesa-de-bilhar-e-jantar"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "adega",
+        "label": "Adega",
+        "emoji": "🍷"
+      },
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      },
+      {
+        "id": "mesa-de-bilhar-e-jantar",
+        "label": "Mesa de Bilhar",
+        "emoji": "🎱"
+      }
+    ]
+  }
+}

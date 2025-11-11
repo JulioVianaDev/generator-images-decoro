@@ -1,0 +1,64 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "maximalist"
+    ],
+    "colorPalette": [
+      "brown"
+    ],
+    "textures": [
+      "metal",
+      "wood"
+    ],
+    "stylesDetails": [
+      {
+        "value": "maximalist",
+        "label": "Maximalista"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "brown",
+        "label": "Marrom"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "metal",
+        "label": "Metal"
+      },
+      {
+        "value": "wood",
+        "label": "Madeira"
+      }
+    ],
+    "comfortElements": [
+      "mirrors",
+      "library",
+      "hometheater",
+      "fireplace"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "mirrors",
+        "label": "Espelhos",
+        "emoji": "🪞"
+      },
+      {
+        "id": "library",
+        "label": "Biblioteca",
+        "emoji": "📚"
+      },
+      {
+        "id": "hometheater",
+        "label": "Home Theater",
+        "emoji": "🎬"
+      },
+      {
+        "id": "fireplace",
+        "label": "Lareiras",
+        "emoji": "🔥"
+      }
+    ]
+  }
+}

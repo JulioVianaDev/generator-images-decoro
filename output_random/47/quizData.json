@@ -1,0 +1,43 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "scandinavian"
+    ],
+    "colorPalette": [
+      "beige",
+      "yellow"
+    ],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "scandinavian",
+        "label": "Escandinavo"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "beige",
+        "label": "Bege"
+      },
+      {
+        "value": "yellow",
+        "label": "Amarelo"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [],
+    "comfortElementsDetails": []
+  }
+}

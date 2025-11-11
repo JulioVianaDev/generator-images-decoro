@@ -1,0 +1,68 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "modern"
+    ],
+    "colorPalette": [
+      "white",
+      "green",
+      "navy"
+    ],
+    "textures": [
+      "stone",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "modern",
+        "label": "Moderno"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "white",
+        "label": "Branco"
+      },
+      {
+        "value": "green",
+        "label": "Verde"
+      },
+      {
+        "value": "navy",
+        "label": "Azul Marinho"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "stone",
+        "label": "Pedra"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "frigobar",
+      "plants",
+      "paintings"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "frigobar",
+        "label": "Frigobar",
+        "emoji": "🍸"
+      },
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      },
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      }
+    ]
+  }
+}

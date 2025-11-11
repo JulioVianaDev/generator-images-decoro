@@ -1,0 +1,38 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "industrial"
+    ],
+    "colorPalette": [
+      "purple"
+    ],
+    "textures": [
+      "stone",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "industrial",
+        "label": "Industrial"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "purple",
+        "label": "Roxo"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "stone",
+        "label": "Pedra"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [],
+    "comfortElementsDetails": []
+  }
+}

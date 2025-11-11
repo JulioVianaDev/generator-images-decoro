@@ -1,0 +1,52 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "rustic"
+    ],
+    "colorPalette": [
+      "gray"
+    ],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "rustic",
+        "label": "Rústico"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "gray",
+        "label": "Cinza"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "fireplace",
+      "hometheater"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "fireplace",
+        "label": "Lareiras",
+        "emoji": "🔥"
+      },
+      {
+        "id": "hometheater",
+        "label": "Home Theater",
+        "emoji": "🎬"
+      }
+    ]
+  }
+}

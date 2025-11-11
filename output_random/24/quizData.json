@@ -1,0 +1,31 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "contemporary"
+    ],
+    "colorPalette": [],
+    "textures": [
+      "metal",
+      "leather"
+    ],
+    "stylesDetails": [
+      {
+        "value": "contemporary",
+        "label": "Contemporâneo"
+      }
+    ],
+    "colorsDetails": [],
+    "texturesDetails": [
+      {
+        "value": "metal",
+        "label": "Metal"
+      },
+      {
+        "value": "leather",
+        "label": "Couro"
+      }
+    ],
+    "comfortElements": [],
+    "comfortElementsDetails": []
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "minimalist"
+    ],
+    "colorPalette": [
+      "brown",
+      "gray",
+      "blue"
+    ],
+    "textures": [
+      "wood",
+      "leather"
+    ],
+    "stylesDetails": [
+      {
+        "value": "minimalist",
+        "label": "Minimalista"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "brown",
+        "label": "Marrom"
+      },
+      {
+        "value": "gray",
+        "label": "Cinza"
+      },
+      {
+        "value": "blue",
+        "label": "Azul"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "leather",
+        "label": "Couro"
+      }
+    ],
+    "comfortElements": [
+      "frigobar",
+      "adega",
+      "plants"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "frigobar",
+        "label": "Frigobar",
+        "emoji": "🍸"
+      },
+      {
+        "id": "adega",
+        "label": "Adega",
+        "emoji": "🍷"
+      },
+      {
+        "id": "plants",
+        "label": "Plantas",
+        "emoji": "🌿"
+      }
+    ]
+  }
+}

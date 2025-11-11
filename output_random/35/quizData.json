@@ -1,0 +1,62 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "contemporary"
+    ],
+    "colorPalette": [
+      "pink",
+      "gray",
+      "purple"
+    ],
+    "textures": [
+      "metal",
+      "stone"
+    ],
+    "stylesDetails": [
+      {
+        "value": "contemporary",
+        "label": "Contemporâneo"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "pink",
+        "label": "Rosa"
+      },
+      {
+        "value": "gray",
+        "label": "Cinza"
+      },
+      {
+        "value": "purple",
+        "label": "Roxo"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "metal",
+        "label": "Metal"
+      },
+      {
+        "value": "stone",
+        "label": "Pedra"
+      }
+    ],
+    "comfortElements": [
+      "mirrors",
+      "sculptures"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "mirrors",
+        "label": "Espelhos",
+        "emoji": "🪞"
+      },
+      {
+        "id": "sculptures",
+        "label": "Escultura",
+        "emoji": "🗿"
+      }
+    ]
+  }
+}

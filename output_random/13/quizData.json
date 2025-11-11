@@ -1,0 +1,31 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "modern"
+    ],
+    "colorPalette": [],
+    "textures": [
+      "stone",
+      "leather"
+    ],
+    "stylesDetails": [
+      {
+        "value": "modern",
+        "label": "Moderno"
+      }
+    ],
+    "colorsDetails": [],
+    "texturesDetails": [
+      {
+        "value": "stone",
+        "label": "Pedra"
+      },
+      {
+        "value": "leather",
+        "label": "Couro"
+      }
+    ],
+    "comfortElements": [],
+    "comfortElementsDetails": []
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "modern"
+    ],
+    "colorPalette": [
+      "purple"
+    ],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "modern",
+        "label": "Moderno"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "purple",
+        "label": "Roxo"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "mesa-de-bilhar-e-jantar",
+      "frigobar",
+      "paintings",
+      "fireplace"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "mesa-de-bilhar-e-jantar",
+        "label": "Mesa de Bilhar",
+        "emoji": "🎱"
+      },
+      {
+        "id": "frigobar",
+        "label": "Frigobar",
+        "emoji": "🍸"
+      },
+      {
+        "id": "paintings",
+        "label": "Quadros",
+        "emoji": "🖼️"
+      },
+      {
+        "id": "fireplace",
+        "label": "Lareiras",
+        "emoji": "🔥"
+      }
+    ]
+  }
+}

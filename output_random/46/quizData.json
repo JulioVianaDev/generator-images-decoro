@@ -1,0 +1,74 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "industrial"
+    ],
+    "colorPalette": [
+      "green",
+      "yellow",
+      "blue"
+    ],
+    "textures": [
+      "wood",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "industrial",
+        "label": "Industrial"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "green",
+        "label": "Verde"
+      },
+      {
+        "value": "yellow",
+        "label": "Amarelo"
+      },
+      {
+        "value": "blue",
+        "label": "Azul"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [
+      "mirrors",
+      "adega",
+      "bar",
+      "library"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "mirrors",
+        "label": "Espelhos",
+        "emoji": "🪞"
+      },
+      {
+        "id": "adega",
+        "label": "Adega",
+        "emoji": "🍷"
+      },
+      {
+        "id": "bar",
+        "label": "Bar de bebidas",
+        "emoji": "🍷"
+      },
+      {
+        "id": "library",
+        "label": "Biblioteca",
+        "emoji": "📚"
+      }
+    ]
+  }
+}

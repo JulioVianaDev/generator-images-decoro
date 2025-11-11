@@ -1,0 +1,51 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "modern"
+    ],
+    "colorPalette": [
+      "white",
+      "green"
+    ],
+    "textures": [
+      "wood",
+      "leather"
+    ],
+    "stylesDetails": [
+      {
+        "value": "modern",
+        "label": "Moderno"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "white",
+        "label": "Branco"
+      },
+      {
+        "value": "green",
+        "label": "Verde"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "wood",
+        "label": "Madeira"
+      },
+      {
+        "value": "leather",
+        "label": "Couro"
+      }
+    ],
+    "comfortElements": [
+      "library"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "library",
+        "label": "Biblioteca",
+        "emoji": "📚"
+      }
+    ]
+  }
+}

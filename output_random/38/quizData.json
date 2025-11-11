@@ -1,0 +1,38 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "classic"
+    ],
+    "colorPalette": [
+      "black"
+    ],
+    "textures": [
+      "leather",
+      "metal"
+    ],
+    "stylesDetails": [
+      {
+        "value": "classic",
+        "label": "Clássico"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "black",
+        "label": "Preto"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "leather",
+        "label": "Couro"
+      },
+      {
+        "value": "metal",
+        "label": "Metal"
+      }
+    ],
+    "comfortElements": [],
+    "comfortElementsDetails": []
+  }
+}

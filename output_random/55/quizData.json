@@ -1,0 +1,74 @@
+{
+  "living_room_and_kitchen": {
+    "decorationStyles": [
+      "maximalist"
+    ],
+    "colorPalette": [
+      "navy",
+      "green",
+      "pink"
+    ],
+    "textures": [
+      "leather",
+      "stone"
+    ],
+    "stylesDetails": [
+      {
+        "value": "maximalist",
+        "label": "Maximalista"
+      }
+    ],
+    "colorsDetails": [
+      {
+        "value": "navy",
+        "label": "Azul Marinho"
+      },
+      {
+        "value": "green",
+        "label": "Verde"
+      },
+      {
+        "value": "pink",
+        "label": "Rosa"
+      }
+    ],
+    "texturesDetails": [
+      {
+        "value": "leather",
+        "label": "Couro"
+      },
+      {
+        "value": "stone",
+        "label": "Pedra"
+      }
+    ],
+    "comfortElements": [
+      "mirrors",
+      "fireplace",
+      "adega",
+      "frigobar"
+    ],
+    "comfortElementsDetails": [
+      {
+        "id": "mirrors",
+        "label": "Espelhos",
+        "emoji": "🪞"
+      },
+      {
+        "id": "fireplace",
+        "label": "Lareiras",
+        "emoji": "🔥"
+      },
+      {
+        "id": "adega",
+        "label": "Adega",
+        "emoji": "🍷"
+      },
+      {
+        "id": "frigobar",
+        "label": "Frigobar",
+        "emoji": "🍸"
+      }
+    ]
+  }
+}
